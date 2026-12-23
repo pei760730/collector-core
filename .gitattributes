@@ -1,3 +1,7 @@
+# 文字檔一律 LF:tests/consumerBump.test.ts 逐字比對 workflow 內容,Windows 簽出成 CRLF 會假紅,
+# 而 `npm run release` 會先跑測試 → 在 Windows 上發不了版。
+* text=auto eol=lf
+
 # 契約檔強制 LF:contracts/voc/dedup_vectors.json 是跨語言 dedup 契約的 canonical 源頭,
 # 下游引擎的 drift-guard 用它的 md5 當指紋。Windows autocrlf 會把 checkout 變 CRLF → md5 不符
 # → 本機假紅。eol=lf 讓任何平台 checkout 都是 LF。
