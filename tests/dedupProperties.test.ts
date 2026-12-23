@@ -118,9 +118,18 @@ const EXTRA = [
   "xsec_token=AB%3D&xsec_source=app_share",
   "next=/reel/AAAAAAAAAAA",
   "redirect=/video/9999999999",
+  "next=/shorts/AAAAAAAAAAA",
+  "from=/videos/9999999999",
   "u=https%3A%2F%2Fa.com",
 ];
-const WRAPPERS = ["l.facebook.com/l.php", "m.facebook.com/l.php", "l.instagram.com/", "l.messenger.com/l.php"];
+const WRAPPERS = [
+  "l.facebook.com/l.php",
+  "lm.facebook.com/l.php",
+  "m.facebook.com/l.php",
+  "l.instagram.com/",
+  "lm.instagram.com/",
+  "l.messenger.com/l.php",
+];
 
 function shared(r: Random, url: string): string {
   const [path, query] = url.split("?") as [string, string?];
